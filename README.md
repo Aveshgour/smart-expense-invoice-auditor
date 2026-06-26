@@ -19,4 +19,5 @@ An advanced enterprise-grade automated auditing system driven by an engineered *
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/your-Aveshgour/smart-expense-invoice-auditor.git
+   git clone https://github.com/Aveshgour/smart-expense-invoice-auditor.git
+   
